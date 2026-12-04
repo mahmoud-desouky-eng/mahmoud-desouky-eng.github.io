@@ -14,5 +14,13 @@
       "package_name": "io.github.mahmoud.civiltools",
       "sha256_cert_fingerprints": ["3D:D6:FE:D5:05:00:F1:7E:E2:83:03:39:AE:F2:17:F5:5F:59:33:D5:52:1B:9A:63:34:76:0A:80:15:95:51:83"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mahmoud.sitereport",
+      "sha256_cert_fingerprints": ["F7:86:9F:17:E5:70:C9:0F:FE:E7:93:6F:0D:06:EA:CC:5A:AA:09:A5:27:90:82:9A:4C:AD:66:8F:6C:1B:AD:1A"]
+    }
   }
 ]
