@@ -70,5 +70,17 @@
         "00:A9:0B:E5:83:7D:55:2F:96:24:E4:4C:D5:56:8C:60:5D:55:DB:0A:F1:57:3B:C0:C7:74:A0:22:F1:14:69:8B"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mahmoud.sitecalc",
+      "sha256_cert_fingerprints": [
+        "54:A8:B9:1F:DF:4D:19:56:7C:4D:AB:BC:F1:00:4C:A9:F6:CC:01:E7:EB:D8:1A:1F:F6:3D:C6:9B:4F:F5:B0:AF"
+      ]
+    }
   }
 ]
